@@ -8,6 +8,11 @@ export default navbar([
     prefix: "/posts/",
     children: [
       {
+        text: "云资源",
+        icon: "cloud",
+        link: "cloud-resources/",
+      },
+      {
         text: "必看",
         icon: "lightbulb",
         prefix: "must-see/",
